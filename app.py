@@ -12,6 +12,7 @@ def home():
     return '<h1>Hello World!</h1>'
 
 
+
 @app.route('/data/<data_entrada>')
 def data_entrada_(data_entrada):
 
